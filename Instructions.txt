@@ -1,0 +1,15 @@
+Create venv (virutal envoriment) and then install the libraries.
+
+Windows OS
+You must have Python version 3.11.9
+1. python -m venv venv
+2. Set-ExecutionPolicy Unrestricted -Scope Process 
+3. \venv\Scripts\activate or .\\venv\Scripts\activate
+4. pip install -r requirements.txt
+
+In case there is some error left use install this libraries under this text.
+
+pip install slack-bolt
+pip install requests
+pip install python-dotenv
+pip install aiohttp 
